@@ -1,0 +1,49 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "role": "Admin",
+      "department": "Engineering",
+      "status": "active",
+      "createdAt": "2024-01-15T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": "Bob Martinez",
+      "email": "bob@example.com",
+      "role": "Developer",
+      "department": "Engineering",
+      "status": "active",
+      "createdAt": "2024-02-20T09:30:00Z"
+    },
+    {
+      "id": "3",
+      "name": "Carol White",
+      "email": "carol@example.com",
+      "role": "Designer",
+      "department": "Product",
+      "status": "inactive",
+      "createdAt": "2024-03-05T14:15:00Z"
+    },
+    {
+      "id": "4",
+      "name": "David Kim",
+      "email": "david@example.com",
+      "role": "Manager",
+      "department": "Operations",
+      "status": "active",
+      "createdAt": "2024-04-10T11:45:00Z"
+    },
+    {
+      "id": "5",
+      "name": "Eva Chen",
+      "email": "eva@example.com",
+      "role": "Developer",
+      "department": "Engineering",
+      "status": "active",
+      "createdAt": "2024-05-22T08:00:00Z"
+    }
+  ]
+}
